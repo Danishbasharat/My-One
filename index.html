@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Heart Proposal</title>
+    <link rel="stylesheet" href="css/love.css">
+</head>
+<body>
+
+    <!-- Background music -->
+    <audio autoplay loop id="audios">
+        <source src="music/love.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="container" onselectstart="return false;" unselectable="on" style="-moz-user-select:none;">
+
+        <!-- Left GIF -->
+        <div class="body_left">
+            <img id="gifBiu" src="images/biubiubiu.gif" alt="GIF" ondragstart="return false;">
+        </div>
+
+        <!-- Heart blocks -->
+        <div class="body_center love">
+            <div class="block">
+                <div class="div1"></div>
+                <div class="div2"></div>
+                <div class="div3"></div>
+                <div class="div4"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Proposal text -->
+    <div class="logo"><b>I <span>Lo</span>ve<span> Y</span>ou</b></div>
+
+    <script src="script/love.js"></script>
+
+</body>
+</html>

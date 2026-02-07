@@ -1,0 +1,83 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: #fff9f9;
+    font-family: 'Vibur', cursive;
+}
+
+/* Container */
+.container {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+/* Left GIF */
+.body_left {
+    width: 100px;
+    height: 100px;
+    left: 50%;
+    bottom: 400px;
+    position: absolute;
+    transform: translateX(-50%);
+}
+
+/* Heart animation container */
+.love {
+    width: 520px;
+    height: 440px;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    margin: -220px 0 0 -260px;
+}
+
+.love .block {
+    position: absolute;
+    visibility: hidden;
+    background-color: transparent;
+}
+
+.love .block div {
+    width: 40px;
+    height: 40px;
+    position: absolute;
+    background: url("../images/heart.png") no-repeat;
+    background-size: contain;
+}
+
+/* Logo text */
+.logo {
+    text-align: center;
+    width: 100%;
+    position: absolute;
+    top: 600px;
+    font-size: 8vh;
+    color: crimson;
+    opacity: 0;
+    animation: fadeIn 2s ease-in forwards;
+    animation-delay: 5s;
+}
+
+.logo b span {
+    animation: blink linear infinite 2s;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes blink {
+    0%, 78%, 80%, 83%, 100% { color: crimson; text-shadow: 0 0 10px #f7bfbf; }
+    79%, 82% { color: #333; text-shadow: none; }
+}
